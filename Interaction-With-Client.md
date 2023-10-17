@@ -1,8 +1,8 @@
-<html>
+## <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-  | Questions | Answers | Objective | Function | Constraint
+  |  Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Should the machine be Automatic or Manual ? | Automatic | ^ |   |  
 2 | Machine should be fixed or portable ? | Portable | ^ |   |  
